@@ -96,7 +96,7 @@ const SITE={
     [
      "Watch the video",
      "Δείτε το βίντεο",
-     "https://chloealigianni.com/_assets/video/df76cf1f9fa69a4275149966c3377c26.mp4",
+     "video/avalanche.mp4",
      "vdf76-30"
     ]
    ],
@@ -785,7 +785,7 @@ const SITE={
     [
      "Watch the video",
      "Δείτε το βίντεο",
-     "https://chloealigianni.com/_assets/video/5b668369e5bba6d98dec4066cd1a2c30.mp4",
+     "video/dance-lab.mp4",
      "v5b66-52"
     ]
    ],
@@ -1668,19 +1668,19 @@ const SITE={
     [
      "Microforum I",
      "Microforum I",
-     "https://chloealigianni.com/_assets/video/03eca99e9a53ca9d4cbd4fb5f55316a7.mp4",
+     "video/microforum-1.mp4",
      "v03ec-200"
     ],
     [
      "Microforum II",
      "Microforum II",
-     "https://chloealigianni.com/_assets/video/ddfc1c8171da72e788df690001cfb246.mp4",
+     "video/microforum-2.mp4",
      "vddfc-60"
     ],
     [
      "Microforum III",
      "Microforum III",
-     "https://chloealigianni.com/_assets/video/f48437a1cc80245c7a541e43c1fa4152.mp4",
+     "video/microforum-3.mp4",
      "vf484-200"
     ]
    ],

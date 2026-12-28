@@ -32,7 +32,7 @@ const text=b=>b.map(x=>x.startsWith('## ')?`<h3>${E(x.slice(3))}</h3>`:`<p>${E(x
 function project(p){if(!list.includes(p))list=P;const n=list.indexOf(p),a=list[(n-1+list.length)%list.length],b=list[(n+1)%list.length],d=dims[p.main],fit=d[1]>d[0]*1.02||d[0]<800;
   return `<div class="page"><a class="back" href="${U('projects')}">← ${t('back')}</a><div class="proj"><div><button class="mainpic ${fit?'fit':''}" data-g="0" aria-label="${t('open')}">${img(p.main,'full',p.t[L]).replace(' loading="lazy"','')}</button>${p.gal.length>1?`<div class="th">${p.gal.map((g,i)=>i?`<button data-g="${i}" aria-label="${t('open')} ${i+1}">${img(g,'thumb')}</button>`:'').join('')}</div>`:''}</div>
 <div><h1>${E(p.t[L])}</h1><div class="meta"><div>${E(p.y[L])}</div><div>${p.tags.map(g=>`<a href="${U(g[2])}">${E(g[L])}</a>`).join(', ')}</div></div>
-${p.vids.length?`<div class="vid ${p.vids.length==1?'one':''}" style="margin:0 0 26px">${p.vids.map(v=>`<a href="${E(v[2])}" data-v ${ext}><div class="fr">${img(v[3])}</div>${E(v[L])}</a>`).join('')}</div>`:''}
+${p.vids.length?`<div class="vid ${p.vids.length==1?'one':''}" style="margin:0 0 26px">${p.vids.map(v=>`<a href="${E(/^https?:/.test(v[2])?v[2]:ROOT+v[2])}" data-v ${ext}><div class="fr">${img(v[3])}</div>${E(v[L])}</a>`).join('')}</div>`:''}
 <div class="txt">${text(p.body[L])}</div>
 ${p.stk.length?`<div class="stk">${p.stk.map(s=>img(s)).join('')}</div>`:''}${p.sub.length?`<div class="snd"><span>${t('sound')}</span>${p.sub.map(s=>`<a href="${E(s[1])}" ${ext}>${E(s[0])}</a>`).join('')}</div>`:''}
 ${p.links.length?`<div class="lk">${p.links.map(l=>`<a href="${E(l[2])}" ${ext}>${E(l[L])}</a>`).join('')}</div>`:''}</div></div>
@@ -57,7 +57,7 @@ document.addEventListener('click',e=>{
   const l=e.target.closest('[data-l]'),g=e.target.closest('[data-g]'),b=e.target.closest('[data-lb]');
   if(l){L=+l.dataset.l;try{sessionStorage.setItem('lang',L?'el':'en')}catch(_){}show(true);document.querySelector(`[data-l="${L}"]`).focus()}
   if(g&&cur){const r=$('rail');r.innerHTML=cur.gal.map(x=>`<div>${img(x,'full',cur.t[L])}</div>`).join('');$('lb').showModal();r.scrollLeft=g.dataset.g*r.clientWidth;$('ct').textContent=+g.dataset.g+1+' / '+cur.gal.length;document.querySelectorAll('.lb.p,.lb.n').forEach(x=>x.hidden=cur.gal.length<2)}
-  const w=e.target.closest('[data-v]');if(w&&!e.ctrlKey&&!e.metaKey){const f=w.querySelector('.fr');if(!f.classList.contains('on')){e.preventDefault();f.innerHTML=player(w.getAttribute('href'));f.classList.add('on')}else e.preventDefault()}
+  const w=e.target.closest('[data-v]');if(w&&!e.ctrlKey&&!e.metaKey){e.preventDefault();const d=document.createElement('div'),u=w.getAttribute('href');d.innerHTML=w.innerHTML;d.firstChild.innerHTML=player(u);d.firstChild.classList.add('on');w.replaceWith(d)}
   if(b){b.dataset.lb=='x'?$('lb').close():go(+b.dataset.lb)}
   if(e.target.closest('#pz')){const v=$('v'),p=v.paused;p?v.play():v.pause();$('pz').innerHTML=`<svg viewBox="0 0 14 14"><path d="${p?'M2 1h3v12H2zM9 1h3v12H9z':'M3 1l10 6-10 6z'}"/></svg>`;$('pz').setAttribute('aria-label',UI[p?'pause':'play'][L])}
 });
