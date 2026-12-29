@@ -46,7 +46,7 @@ let cur=null;
 function show(keep){
   const v=PAGE,y=scrollY;cur=P.find(p=>p.id==v);if(cur&&cat(mem('cat')))projects(mem('cat'));
   const h=cur?project(cur):v=='projects'?projects():cat(v)?projects(v):v=='about'?aboutV():v=='press'?pressV():v=='contact'?contactV():home();
-  document.documentElement.lang=L?'el':'en';document.body.className=/class="hero"/.test(h)?'home':'';head(v);$('main').innerHTML=h;const T=cur?cur.t[L]:cat(v)?cat(v)[1+L]:{projects:UI.hProj,about:UI.hAbout,press:UI.hPress,contact:UI.hContact}[v]?.[L];document.title=(T?T+' | ':'')+UI.name[L];
+  document.documentElement.lang=L?'el':'en';document.body.className=/class="hero"/.test(h)?'home':'';head(v);$('main').innerHTML=h;const T=cur?cur.t[L]:cat(v)?cat(v)[1+L]:{projects:UI.hProj,about:UI.hAbout,press:UI.hPress,contact:UI.hContact}[v]?.[L];document.title=T?T+' | '+UI.name[L]:L?'Χλόη Αλιγιάννη | Χορογράφος':'Chloe Aligianni | Χλόη Αλιγιάννη | Choreographer and interdisciplinary artist, Athens';
   if(keep)scrollTo(0,y);const vd=$('v');if(vd){vd.muted=true;if(matchMedia('(prefers-reduced-motion:reduce)').matches)vd.pause();else vd.play().catch(()=>{})}
 }
 const go=d=>{const r=$('rail');r.scrollTo({left:(Math.round(r.scrollLeft/r.clientWidth)+d)*r.clientWidth,behavior:'smooth'})};
