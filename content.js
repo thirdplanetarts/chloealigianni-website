@@ -433,11 +433,11 @@ const SITE={
    "body": [
     [
      "An interdisciplinary artistic research project in development that commenced at a month long residency exploring the notions of fertility, regeneration, and ecological interconnectedness through the meeting of art, agriculture and soil microbiology. Taking place at Ferme de la Mhotte in the Bourbonnais Bocage region of France, the project brings together artists and researchers to investigate traditional and contemporary practices of soil fertilisation and revitalisation. Through exchanges with local agricultural knowledge, microbiological research and mythological narratives, the residency explores the relationships between human and more-than-human forms of life, with particular reference to the Greek mythological figures of Demeter and Persephone. The research unfolds through a dialogue between artistic practices, scientific inquiry, and embodied knowledge, drawing inspiration from seasonal cycles, agricultural tools, materials and rituals of fertility. The residency will inform the development of a performance-based work integrating choreography, text and sculptural objects.",
-     "The project brings together “host mentors” Xavier Fourt (artist-researcher) and Nessa Nalin (artist-farmer) with the artists Irini Athanassakis (artist- researcher, AU), Chloé Aligianni (dancer, GR), and Julian Chollet (artist-researcher in biology, S) and Leonore Bonaccini (artist) as the coordinator of the residency, for a developing collaborative exploration into the intersections of artistic experimentation and agricultural ecology, opening up new perspectives on fertility beyond the logic of abundance and productivity."
+     "The project brings together host mentors Xavier Fourt (artist-researcher) and Leonore Bonaccini (artist and coordinator of the residency) of Champ des Possibles with the artists Nessa Nalin (artist-farmer), Irini Athanassakis (artist-researcher, AU) and Chloe Aligianni (dancer, GR), for a developing collaborative exploration into the intersections of artistic experimentation and agricultural ecology, opening up new perspectives on fertility beyond the logic of abundance and productivity."
     ],
     [
      "Διεπιστημονική καλλιτεχνική έρευνα σε εξέλιξη, που ξεκίνησε με μια μηνιαία φιλοξενία γύρω από τις έννοιες της γονιμότητας, της αναγέννησης και της οικολογικής αλληλεξάρτησης, στη συνάντηση της τέχνης με τη γεωργία και τη μικροβιολογία του εδάφους. Στη Ferme de la Mhotte, στην περιοχή Bourbonnais Bocage της Γαλλίας, καλλιτέχνες και ερευνητές μελετούν παραδοσιακές και σύγχρονες πρακτικές λίπανσης και αναζωογόνησης του εδάφους. Μέσα από ανταλλαγές με την τοπική αγροτική γνώση, τη μικροβιολογική έρευνα και τις μυθολογικές αφηγήσεις, η φιλοξενία εξερευνά τις σχέσεις ανάμεσα στις ανθρώπινες και τις μη ανθρώπινες μορφές ζωής, με αναφορά στη Δήμητρα και την Περσεφόνη. Η έρευνα εμπνέεται από τους κύκλους των εποχών, τα αγροτικά εργαλεία, τα υλικά και τις τελετουργίες γονιμότητας και θα οδηγήσει σε ένα παραστατικό έργο με χορογραφία, κείμενο και γλυπτικά αντικείμενα.",
-     "Το έργο φέρνει κοντά τους μέντορες φιλοξενίας Xavier Fourt (καλλιτέχνης-ερευνητής) και Nessa Nalin (καλλιτέχνιδα-αγρότισσα) με τους καλλιτέχνες Ειρήνη Αθανασάκη (καλλιτέχνιδα-ερευνήτρια), Χλόη Αλιγιάννη (χορεύτρια) και Julian Chollet (καλλιτέχνης-ερευνητής στη βιολογία), με συντονίστρια τη Leonore Bonaccini. Μια συλλογική εξερεύνηση στη διασταύρωση του καλλιτεχνικού πειραματισμού και της αγροοικολογίας, που ανοίγει νέες οπτικές για τη γονιμότητα πέρα από τη λογική της αφθονίας και της παραγωγικότητας."
+     "Το έργο φέρνει κοντά τους μέντορες φιλοξενίας Xavier Fourt (καλλιτέχνης-ερευνητής) και Leonore Bonaccini (καλλιτέχνιδα και συντονίστρια της φιλοξενίας) από το Champ des Possibles με τις καλλιτέχνιδες Nessa Nalin (καλλιτέχνιδα-αγρότισσα), Ειρήνη Αθανασάκη (καλλιτέχνιδα-ερευνήτρια) και Χλόη Αλιγιάννη (χορεύτρια). Μια συλλογική εξερεύνηση στη διασταύρωση του καλλιτεχνικού πειραματισμού και της αγροοικολογίας, που ανοίγει νέες οπτικές για τη γονιμότητα πέρα από τη λογική της αφθονίας και της παραγωγικότητας."
     ]
    ],
    "cr": [
@@ -898,11 +898,6 @@ const SITE={
    ],
    "vids": [],
    "links": [
-    [
-     "Share your thoughts",
-     "Μοιραστείτε τις σκέψεις σας",
-     "https://docs.google.com/forms/d/e/1FAIpQLSftPQZM2m2_2m6YXyDv98ZCs1B-eJQ9t7bSG3SewILkcaS1dQ/viewform"
-    ],
     [
      "Athens Video Dance Project",
      "Athens Video Dance Project",
@@ -2920,6 +2915,24 @@ const SITE={
      "Χορογραφία",
      "Chloe Aligianni",
      "Χλόη Αλιγιάννη"
+    ],
+    [
+     "Performers",
+     "Ερμηνεία",
+     "Gaia Cicolani, Chloe Aligianni",
+     "Gaia Cicolani, Χλόη Αλιγιάννη"
+    ],
+    [
+     "Original music",
+     "Πρωτότυπη μουσική",
+     "Stelios Kyriakidis",
+     "Στέλιος Κυριακίδης"
+    ],
+    [
+     "Supported by",
+     "Με την υποστήριξη",
+     "Resolution @ The Place Festival, Trinity Laban Conservatoire for Music and Dance",
+     "Resolution @ The Place Festival, Trinity Laban Conservatoire for Music and Dance"
     ]
    ],
    "main": "e43a5f71",
