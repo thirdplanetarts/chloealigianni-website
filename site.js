@@ -32,7 +32,7 @@ const text=b=>b.map(x=>x.startsWith('## ')?`<h3>${E(x.slice(3))}</h3>`:`<p>${E(x
 function project(p){if(!list.includes(p))list=P;const n=list.indexOf(p),a=list[(n-1+list.length)%list.length],b=list[(n+1)%list.length],d=dims[p.main],fit=d[1]>d[0]*1.02||d[0]<800;
   return `<div class="page"><a class="back" href="${U('projects')}">← ${t('back')}</a><div class="proj"><div><button class="mainpic ${fit?'fit':''}" data-g="0" aria-label="${t('open')}">${img(p.main,'full',p.t[L]).replace(' loading="lazy"','')}</button>${p.gal.length>1?`<div class="th">${p.gal.map((g,i)=>i?`<button data-g="${i}" aria-label="${t('open')} ${i+1}">${img(g,'thumb')}</button>`:'').join('')}</div>`:''}</div>
 <div><h1>${E(p.t[L])}</h1><div class="meta"><div>${E(p.y[L])}</div><div>${p.tags.map(g=>`<a href="${U(g[2])}">${E(g[L])}</a>`).join(', ')}</div></div>
-${p.vids.length?`<div class="vid ${p.vids.length==1?'one':''}" style="margin:0 0 26px">${p.vids.map(v=>`<a href="${E(/^https?:/.test(v[2])?v[2]:ROOT+v[2])}" data-v ${ext}><div class="fr">${img(v[3])}</div>${E(v[L])}</a>`).join('')}</div>`:''}
+${p.vids.length?`<div class="vid ${p.vids.length==1||p.vids.some(v=>v[4])?'one':''}" style="margin:0 0 26px">${p.vids.map(v=>`<a href="${E(/^https?:/.test(v[2])?v[2]:ROOT+v[2])}" data-v ${ext}><div class="fr ${v[4]||''}">${img(v[3])}</div>${E(v[L])}</a>`).join('')}</div>`:''}
 <div class="txt">${text(p.body[L])}</div>
 ${p.stk.length?`<div class="stk">${p.stk.map(s=>img(s)).join('')}</div>`:''}${p.sub.length?`<div class="snd"><span>${t('sound')}</span>${p.sub.map(s=>`<a href="${E(s[1])}" ${ext}>${E(s[0])}</a>`).join('')}</div>`:''}
 ${p.links.length?`<div class="lk">${p.links.map(l=>`<a href="${E(l[2])}" ${ext}>${E(l[L])}</a>`).join('')}</div>`:''}</div></div>

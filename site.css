@@ -35,7 +35,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0008,#0000 26%,#0000 48%,#000b)}
 .hero .in{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:clamp(22px,4vh,44px)}
-.hero h1{font-size:clamp(40px,7vw,102px);font-weight:400;letter-spacing:-.035em;line-height:.95}
+.hero h1{font-size:clamp(20px,3.5vw,51px);font-weight:400;letter-spacing:-.035em;line-height:.95}
 .hero p{font-size:clamp(17px,1.6vw,22px);margin:14px 0 26px;max-width:44ch}
 .disc{display:flex;flex-wrap:wrap;gap:4px 26px;padding-right:60px}.disc a{text-decoration:none;min-height:40px;display:inline-flex;align-items:center;border-bottom:1px solid #ffffff70}.disc a:hover{color:#fff;border-color:#fff}
 .pause{position:absolute;z-index:3;right:var(--pad);bottom:clamp(22px,4vh,44px);width:44px;height:44px;border:1px solid #ffffffa0;border-radius:50%;display:grid;place-items:center}.pause svg{width:14px;fill:#fff}
@@ -76,3 +76,5 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-wi
 .lb{position:absolute;z-index:2;width:48px;height:48px;display:grid;place-items:center;font-size:26px;background:#0009;border-radius:50%}.lb.x{top:10px;right:12px}.lb.p{left:10px;top:50%}.lb.n{right:10px;top:50%}#ct{position:absolute;left:20px;top:20px;font-size:15px}
 
 .vid .fr.on::after{display:none}.vid>div{font-weight:600}.vid iframe,.vid video{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* upright video */
+.vid .fr.tall{aspect-ratio:12/17;max-width:340px}

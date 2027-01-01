@@ -318,8 +318,8 @@ const SITE={
      "Αθηνά Δεληγιάννη"
     ],
     [
-     "Editor",
-     "Επιμέλεια κειμένων",
+     "Communication texts",
+     "Κείμενα επικοινωνίας",
      "Christina Dilari",
      "Χριστίνα Δηλάρη"
     ],
@@ -372,6 +372,21 @@ const SITE={
      "[d]arc awards, 4th place",
      "[d]arc awards, 4η θέση",
      "https://darcawards.com/portfolio/the-space-cadet-greece/"
+    ],
+    [
+     "Interview, Madame Figaro",
+     "Συνέντευξη, Madame Figaro",
+     "https://www.madamefigaro.gr/life/politismos/156145/xloi-aligianni-pos-sou-irthe-na-kaneis-mia-parastasi-xorou-me-astronautes"
+    ],
+    [
+     "Interview, Quinta Theatre",
+     "Συνέντευξη, Quinta Theatre",
+     "https://quinta-theater.gr/chloi-aligianni-otan-choreyeis-niotheis-o-pliris-eaytos-soy-kai-apolyta-zontanos/"
+    ],
+    [
+     "Interview, in.gr",
+     "Συνέντευξη, in.gr",
+     "https://www.in.gr/2025/04/22/life/culture-live/mia-empeiria-pou-kseperna-ta-oria-tis-varytitas-xloi-aligianni-mila-gia-osa-tha-doume-sto-space-cadet/"
     ]
    ],
    "logos": [
@@ -429,14 +444,14 @@ const SITE={
     [
      "Host mentors",
      "Μέντορες φιλοξενίας",
-     "Xavier Fourt, Nessa Nalin",
-     "Xavier Fourt, Nessa Nalin"
+     "Xavier Fourt & Leonore Bonaccini (Champ des Possibles)",
+     "Xavier Fourt & Leonore Bonaccini (Champ des Possibles)"
     ],
     [
      "Artists",
      "Καλλιτέχνες",
-     "Irini Athanassakis, Chloe Aligianni, Julian Chollet",
-     "Irini Athanassakis, Χλόη Αλιγιάννη, Julian Chollet"
+     "Xavier Fourt, Nessa Nalin, Leonore Bonaccini, Irini Athanassakis, Chloe Aligianni",
+     "Xavier Fourt, Nessa Nalin, Leonore Bonaccini, Irini Athanassakis, Χλόη Αλιγιάννη"
     ],
     [
      "Residency coordinator",
@@ -787,9 +802,22 @@ const SITE={
      "Δείτε το βίντεο",
      "video/dance-lab.mp4",
      "v5b66-52"
+    ],
+    [
+     "Watch the workshop video",
+     "Δείτε το βίντεο του εργαστηρίου",
+     "video/dance-lab-workshop.mp4",
+     "v-dlw",
+     "tall"
     ]
    ],
-   "links": [],
+   "links": [
+    [
+     "Municipal Theatre of Piraeus",
+     "Δημοτικό Θέατρο Πειραιά",
+     "https://dithepi.gr/"
+    ]
+   ],
    "logos": [
     "42259ce6"
    ],
@@ -826,22 +854,14 @@ const SITE={
    ],
    "body": [
     [
-     "This object marks the beginning of an interdisciplinary journey in which I explore everything related to the human heart. Moving between the material and the metaphysical, medical diagnosis and desire, the objective and the symbolic, I engage in a dialogue with my own organ’s decision to change the rhythm of its beats. Here, a series of artistic decisions are made from the heart, guided by emotion, marking the beginning of a journey that will unfold through choreography and visual art. You are invited to contribute to this project by sharing your thoughts through the link below or by interacting with the installation.",
-     "When my body becomes ill, as a dancer, I wonder about the origins of my condition. I oscillate between what the doctors tell me and what I feel might be the karmic touch of fate and a sign of some kind. I wonder if this is the artists natural tendency or need to find meaning in everything. Is this merely a physical problem? Is it the tissues, the cells, the microorganisms in a random malfunction? Or is this something deeper? A physical expression of the metaphysical world? A psychological imprint on the body? A release of hidden or suppressed feelings and desires? A guidance from the spirit realm? A calling to reroute?",
-     "“Your muscular heart, the main organ in your cardiovascular system, is vital for life. Its parts work together to move blood through your body in a coordinated way. It constantly sends oxygen to your cells and takes away waste. Many conditions can affect this organ and keep it from working well. The heart is a fist-sized organ that pumps blood throughout your body. Muscle and tissue make up this powerhouse organ. Your heart contains four muscular sections (chambers) that briefly hold blood before moving it. Electrical impulses make your heart beat, moving blood through these chambers. Your brain and nervous system direct your heart’s function.” Cleveland clinic.org",
-     "“Hope deferred makes the heart sick, but a longing fulfilled is a tree of life.” Proverbs 13:12",
-     "## Playlist",
-     "“Bringin’ On the Heartbreak”, Def Leppard. “Send Her My Love”, Journey. “Hungry Heart”, Bruce Springsteen. “Kickstart My Heart”, Mötley Crüe. “Missing You”, Diana Ross. “Headed For A Heartbreak”, Winger. “Why Can’t This Be Love”, Van Halen. “Tell It To My Heart”, Taylor Dayne. “All Or Nothing”, Whitesnake. “Unchain My Heart”, Joe Cocker. “Summer of ’69”, Bryan Adams. “Stop Draggin’ My Heart Around”, Stevie Nicks with Tom Petty & The Heartbreakers. Interwoven with a 70 bpm pulse (normal ECG) and a 110 bpm arrhythmia (abnormal ECG).",
-     "Many thanks to Yannis Aligiannis for construction guidance and support, and to Athens Video Dance Project for providing a platform for experimentation."
+     "This object marks the beginning of an interdisciplinary journey in which I explore everything related to the human heart. Moving between the material and the metaphysical, medical diagnosis and desire, the objective and the symbolic, I engage in a dialogue with my own organ’s decision to change the rhythm of its beats.",
+     "First sharing of ideas at Athens Video Dance Project Promenade Festival 17.",
+     "More information coming soon..."
     ],
     [
-     "Αυτό το αντικείμενο σηματοδοτεί την αρχή ενός δια-καλλιτεχνικού ταξιδιού στο οποίο εξερευνώ όλα όσα σχετίζονται με την ανθρώπινη καρδιά. Ανάμεσα στο υλικό και το μεταφυσικό, την ιατρική γνωμάτευση και την επιθυμία, το αντικειμενικό και το συμβολικό, συνομιλώ με την απόφαση του οργάνου μου να αλλάξει τον ρυθμό των παλμών του. Εδώ, μια σειρά καλλιτεχνικών αποφάσεων ‘από καρδιάς’ και με οδηγό το συναίσθημα, ως αρχή μιας διαδρομής που θα εξελιχθεί χορογραφικά και εικαστικά. Μπορείτε να συνεισφέρετε στο έργο αφήνοντας σκέψεις στον σύνδεσμο παρακάτω ή διαδρώντας με την εγκατάσταση.",
-     "Όταν το σώμα μου αρρωσταίνει, ως χορεύτρια αναρωτιέμαι για τα αίτια της κατάστασης. Αμφιταλαντεύομαι ανάμεσα σε όσα μου λένε οι γιατροί και σε αυτό που αισθάνομαι πως ίσως αποτελεί ένα καρμικό άγγιγμα της μοίρας ή κάποιου τύπου σημάδι. Αναρωτιέμαι αν αυτή είναι μια φυσική τάση ή ανάγκη των καλλιτεχνών να αναζητούν νόημα και συμβολισμό στα πάντα. Είναι απλώς ένα σωματικό πρόβλημα; Είναι οι ιστοί, τα κύτταρα, οι μικροοργανισμοί που βρίσκονται σε μια τυχαία δυσλειτουργία; Ή μήπως πρόκειται για κάτι βαθύτερο; Μια σωματική έκφραση του μεταφυσικού κόσμου; Ένα ψυχολογικό αποτύπωμα στο σώμα; Μια απελευθέρωση κρυμμένων ή καταπιεσμένων συναισθημάτων και επιθυμιών; Ένα καθοδηγητικό σημάδι από το υπερπέραν; Ένα κάλεσμα για αλλαγή πορείας;",
-     "«Η μυώδης καρδιά σου, το κύριο όργανο του καρδιαγγειακού σου συστήματος, είναι ζωτικής σημασίας για τη ζωή. Τα επιμέρους μέρη της συνεργάζονται, ώστε να κυκλοφορεί το αίμα στο σώμα σου με συντονισμένο τρόπο. Στέλνει αδιάκοπα οξυγόνο στα κύτταρά σου και απομακρύνει τα άχρηστα προϊόντα του μεταβολισμού. Πολλές παθήσεις μπορούν να επηρεάσουν αυτό το όργανο και να εμποδίσουν την ομαλή λειτουργία του. Η καρδιά είναι ένα όργανο στο μέγεθος περίπου μιας γροθιάς, το οποίο αντλεί αίμα σε ολόκληρο το σώμα σου. Αποτελείται από μυϊκό ιστό και άλλους ιστούς και είναι ένα πραγματικό ζωτικό κέντρο του οργανισμού. Η καρδιά σου διαθέτει τέσσερα μυϊκά τμήματα (κοιλότητες), τα οποία συγκρατούν προσωρινά το αίμα πριν το προωθήσουν. Τα ηλεκτρικά ερεθίσματα προκαλούν τους χτύπους της καρδιάς, μετακινώντας το αίμα μέσα από αυτές τις κοιλότητες. Ο εγκέφαλος και το νευρικό σου σύστημα κατευθύνουν τη λειτουργία της καρδιάς σου.» Cleveland clinic.org",
-     "«Ἡ ἐλπὶς ἀναβαλλομένη ἀτονίζει τὴν καρδίαν· τὸ δὲ ποθούμενον, ὅταν ἔρχηται, εἶναι δένδρον ζωῆς.»",
-     "## Playlist",
-     "«Bringin’ On the Heartbreak», Def Leppard. «Send Her My Love», Journey. «Hungry Heart», Bruce Springsteen. «Kickstart My Heart», Mötley Crüe. «Missing You», Diana Ross. «Headed For A Heartbreak», Winger. «Why Can’t This Be Love», Van Halen. «Tell It To My Heart», Taylor Dayne. «All Or Nothing», Whitesnake. «Unchain My Heart», Joe Cocker. «Summer of ’69», Bryan Adams. «Stop Draggin’ My Heart Around», Stevie Nicks με Tom Petty & The Heartbreakers. Ανάμεσά τους, παλμός 70 bpm (φυσιολογικό ΗΚΓ) και αρρυθμία 110 bpm (παθολογικό ΗΚΓ).",
-     "Ευχαριστώ τον Γιάννη Αλιγιάννη για την πολύτιμη βοήθεια και καθοδήγηση στην κατασκευή."
+     "Αυτό το αντικείμενο σηματοδοτεί την αρχή ενός δια-καλλιτεχνικού ταξιδιού στο οποίο εξερευνώ όλα όσα σχετίζονται με την ανθρώπινη καρδιά. Ανάμεσα στο υλικό και το μεταφυσικό, την ιατρική γνωμάτευση και την επιθυμία, το αντικειμενικό και το συμβολικό, συνομιλώ με την απόφαση του οργάνου μου να αλλάξει τον ρυθμό των παλμών του.",
+     "Πρώτο μοίρασμα ιδεών στο Athens Video Dance Project Promenade Festival 17.",
+     "Περισσότερες πληροφορίες σύντομα..."
     ]
    ],
    "cr": [
@@ -882,6 +902,11 @@ const SITE={
      "Share your thoughts",
      "Μοιραστείτε τις σκέψεις σας",
      "https://docs.google.com/forms/d/e/1FAIpQLSftPQZM2m2_2m6YXyDv98ZCs1B-eJQ9t7bSG3SewILkcaS1dQ/viewform"
+    ],
+    [
+     "Athens Video Dance Project",
+     "Athens Video Dance Project",
+     "https://www.athensvideodanceproject.gr/"
     ]
    ],
    "logos": [],
@@ -963,16 +988,16 @@ const SITE={
      "Polena Kolia Petersen, Χλόη Αλιγιάννη"
     ],
     [
-     "Direction",
-     "Σκηνοθεσία",
+     "Documentary direction",
+     "Σκηνοθεσία ντοκιμαντέρ",
      "Xenia Tsilochristou",
      "Ξένια Τσιλοχρήστου"
     ],
     [
      "Screenplay",
      "Σενάριο",
-     "Xenia Tsilochristou",
-     "Ξένια Τσιλοχρήστου"
+     "Xenia Tsilochristou, Polena Kolia Petersen & Chloe Aligianni",
+     "Ξένια Τσιλοχρήστου, Polena Kolia Petersen & Χλόη Αλιγιάννη"
     ],
     [
      "Director of photography",
@@ -1080,7 +1105,12 @@ const SITE={
    ],
    "links": [],
    "logos": [
-    "124cd683"
+    "lg-aog@",
+    "lg-min@",
+    "lg-flux",
+    "lg-leros",
+    "lg-bluestar",
+    "lg-seaways"
    ],
    "stk": [],
    "sub": [],
@@ -1299,6 +1329,11 @@ const SITE={
      "Neos Kosmos Theatre",
      "Θέατρο του Νέου Κόσμου",
      "https://nkt.gr/plays/mari-antouanet-savon-original-i-asfi3ia-tou-poupoulou-otan-peftei/"
+    ],
+    [
+     "Ginger Creepers",
+     "Ginger Creepers",
+     "https://www.gingercreepers.com/"
     ]
    ],
    "logos": [],
@@ -1419,7 +1454,13 @@ const SITE={
     "2e13b81c"
    ],
    "vids": [],
-   "links": [],
+   "links": [
+    [
+     "Ginger Creepers",
+     "Ginger Creepers",
+     "https://www.gingercreepers.com/"
+    ]
+   ],
    "logos": [],
    "stk": [],
    "sub": [],
@@ -1565,7 +1606,13 @@ const SITE={
     "f904fa1b"
    ],
    "vids": [],
-   "links": [],
+   "links": [
+    [
+     "Ginger Creepers",
+     "Ginger Creepers",
+     "https://www.gingercreepers.com/"
+    ]
+   ],
    "logos": [],
    "stk": [],
    "sub": [],
@@ -2596,15 +2643,29 @@ const SITE={
     "er3",
     "er4"
    ],
-   "vids": [],
-   "links": [
+   "vids": [
     [
-     "Watch the clip on Nicola Dale’s website",
-     "Δείτε το απόσπασμα στην ιστοσελίδα της Nicola Dale",
-     "https://www.nicoladale.com"
+     "Watch the video",
+     "Δείτε το βίντεο",
+     "video/era-of-abbreviation.mp4",
+     "v-era"
     ]
    ],
-   "logos": [],
+   "links": [
+    [
+     "Nicola Dale",
+     "Nicola Dale",
+     "https://www.nicoladale.com"
+    ],
+    [
+     "Standpoint",
+     "Standpoint",
+     "https://standpointlondon.co.uk/residencies/2017-18/nicola-dale/"
+    ]
+   ],
+   "logos": [
+    "lg-chisenhale"
+   ],
    "stk": [],
    "sub": [],
    "note": null,
@@ -2816,6 +2877,74 @@ const SITE={
      "https://www.taniazevedo.com/pieceofsilk"
     ]
    ],
+   "logos": [],
+   "stk": [],
+   "sub": [],
+   "note": null,
+   "cv": 1
+  },
+  {
+   "id": "meteora",
+   "t": [
+    "Meteora",
+    "Μετέωρα"
+   ],
+   "y": [
+    "2013",
+    "2013"
+   ],
+   "tags": [
+    [
+     "choreography",
+     "χορογραφία",
+     "choreography"
+    ]
+   ],
+   "s": [
+    "Two performers walk, run, pause and dance, suspended between sky and earth.",
+    "Δύο ερμηνεύτριες περπατούν, τρέχουν, σταματούν και χορεύουν, μετέωρες ανάμεσα σε ουρανό και γη."
+   ],
+   "body": [
+    [
+     "Inspired by a group of Byzantine monasteries in central Greece that lie on top of ancient rock formations as if suspended between sky and earth, Meteora looks at states of transition and suspension as stimuli for movement. Two performers walk, run, pause and dance while finding themselves caught between moments and spaces.",
+     "Supported by Trinity Laban Conservatoire. Resolution! festival at The Place, London."
+    ],
+    [
+     "Εμπνευσμένο από τα βυζαντινά μοναστήρια της κεντρικής Ελλάδας που στέκουν πάνω σε αρχαίους βράχους σαν να αιωρούνται ανάμεσα σε ουρανό και γη, το έργο βλέπει τις καταστάσεις μετάβασης και αιώρησης ως ερεθίσματα για κίνηση. Δύο ερμηνεύτριες περπατούν, τρέχουν, σταματούν και χορεύουν, παγιδευμένες ανάμεσα σε στιγμές και χώρους.",
+     "Με την υποστήριξη του Trinity Laban Conservatoire. Φεστιβάλ Resolution!, The Place, Λονδίνο."
+    ]
+   ],
+   "cr": [
+    [
+     "Choreography",
+     "Χορογραφία",
+     "Chloe Aligianni",
+     "Χλόη Αλιγιάννη"
+    ]
+   ],
+   "main": "e43a5f71",
+   "tile": "e43a5f71",
+   "pos": "50% 50%",
+   "gal": [
+    "e43a5f71",
+    "u02ca",
+    "u4a14",
+    "ub413",
+    "u5a63",
+    "u3464",
+    "u7dcf",
+    "u7160",
+    "u67de"
+   ],
+   "vids": [
+    [
+     "Watch the video",
+     "Δείτε το βίντεο",
+     "https://vimeo.com/87341858",
+     "vm-87341858"
+    ]
+   ],
+   "links": [],
    "logos": [],
    "stk": [],
    "sub": [],
@@ -3100,67 +3229,6 @@ const SITE={
    "sub": [],
    "note": null,
    "cv": 1
-  },
-  {
-   "id": "meteora",
-   "t": [
-    "Meteora",
-    "Μετέωρα"
-   ],
-   "y": [
-    "2013",
-    "2013"
-   ],
-   "tags": [
-    [
-     "choreography",
-     "χορογραφία",
-     "choreography"
-    ]
-   ],
-   "s": [
-    "Two performers walk, run, pause and dance, suspended between sky and earth.",
-    "Δύο ερμηνεύτριες περπατούν, τρέχουν, σταματούν και χορεύουν, μετέωρες ανάμεσα σε ουρανό και γη."
-   ],
-   "body": [
-    [
-     "Inspired by a group of Byzantine monasteries in central Greece that lie on top of ancient rock formations as if suspended between sky and earth, Meteora looks at states of transition and suspension as stimuli for movement. Two performers walk, run, pause and dance while finding themselves caught between moments and spaces.",
-     "Supported by Trinity Laban Conservatoire. Resolution! festival at The Place, London."
-    ],
-    [
-     "Εμπνευσμένο από τα βυζαντινά μοναστήρια της κεντρικής Ελλάδας που στέκουν πάνω σε αρχαίους βράχους σαν να αιωρούνται ανάμεσα σε ουρανό και γη, το έργο βλέπει τις καταστάσεις μετάβασης και αιώρησης ως ερεθίσματα για κίνηση. Δύο ερμηνεύτριες περπατούν, τρέχουν, σταματούν και χορεύουν, παγιδευμένες ανάμεσα σε στιγμές και χώρους.",
-     "Με την υποστήριξη του Trinity Laban Conservatoire. Φεστιβάλ Resolution!, The Place, Λονδίνο."
-    ]
-   ],
-   "cr": [
-    [
-     "Choreography",
-     "Χορογραφία",
-     "Chloe Aligianni",
-     "Χλόη Αλιγιάννη"
-    ]
-   ],
-   "main": "e43a5f71",
-   "tile": "e43a5f71",
-   "pos": "50% 50%",
-   "gal": [
-    "e43a5f71",
-    "u02ca",
-    "u4a14",
-    "ub413",
-    "u5a63",
-    "u3464",
-    "u7dcf",
-    "u7160",
-    "u67de"
-   ],
-   "vids": [],
-   "links": [],
-   "logos": [],
-   "stk": [],
-   "sub": [],
-   "note": null,
-   "cv": 1
   }
  ],
  "cats": [
@@ -3340,6 +3408,22 @@ const SITE={
   ]
  },
  "dims": {
+  "27815087": [
+   720,
+   1080
+  ],
+  "61186761": [
+   1080,
+   810
+  ],
+  "85279654": [
+   810,
+   1080
+  ],
+  "93497247": [
+   1080,
+   720
+  ],
   "47779a27": [
    1500,
    1002
@@ -3381,10 +3465,6 @@ const SITE={
    1080
   ],
   "74ed5d53": [
-   1080,
-   810
-  ],
-  "61186761": [
    1080,
    810
   ],
@@ -3583,10 +3663,6 @@ const SITE={
   "d140f57c": [
    1080,
    810
-  ],
-  "85279654": [
-   810,
-   1080
   ],
   "1dc991d8": [
    1080,
@@ -3960,10 +4036,6 @@ const SITE={
    900,
    506
   ],
-  "124cd683": [
-   420,
-   85
-  ],
   "176dee29": [
    1500,
    938
@@ -4103,10 +4175,6 @@ const SITE={
   "058c4970": [
    1080,
    720
-  ],
-  "27815087": [
-   720,
-   1080
   ],
   "cd6f2b44": [
    1000,
@@ -4269,10 +4337,6 @@ const SITE={
    720
   ],
   "72a4a8c2": [
-   1080,
-   720
-  ],
-  "93497247": [
    1080,
    720
   ],
@@ -4791,6 +4855,42 @@ const SITE={
   "e84b5d6c": [
    800,
    502
+  ],
+  "lg-aogel": [
+   384,
+   120
+  ],
+  "lg-aogen": [
+   349,
+   109
+  ],
+  "lg-leros": [
+   155,
+   219
+  ],
+  "lg-bluestar": [
+   600,
+   88
+  ],
+  "lg-seaways": [
+   600,
+   88
+  ],
+  "lg-chisenhale": [
+   421,
+   157
+  ],
+  "v-dlw": [
+   720,
+   1020
+  ],
+  "v-era": [
+   1000,
+   562
+  ],
+  "vm-87341858": [
+   900,
+   506
   ]
  }
 };
